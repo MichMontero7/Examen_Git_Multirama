@@ -3,3 +3,6 @@
 
 
 [Operación] Función Suma Implementada
+
+[Operación] Función resta implementada
+
